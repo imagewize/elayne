@@ -151,6 +151,8 @@ Elayne is created and maintained by [Jasper Frumau](https://imagewize.com).
 
 **[View Demo](https://demo.imagewize.com)** | **[Visit Imagewize](https://imagewize.com)**
 
+Want an AI agent workflow for building Elayne sites at your agency? [Imagewize sets it up at a fixed price](https://imagewize.com/claude-code-setup-wordpress-agencies/).
+
 ## License
 
 GNU General Public License v3.0 (or later). See [LICENSE.md](LICENSE.md).
