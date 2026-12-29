@@ -1,10 +1,10 @@
 === Elayne WordPress Block Theme ===
 Contributors: Rhand
-Tags: block-patterns, block-styles, blog, custom-colors, custom-logo, custom-menu, e-commerce, editor-style, featured-images, full-site-editing, grid-layout, news, template-editing, threaded-comments, translation-ready, wide-blocks
+Tags: block-patterns, block-styles, blog, custom-colors, custom-logo, custom-menu, e-commerce, editor-style, featured-images, full-site-editing, grid-layout, news, style-variations, template-editing, threaded-comments, translation-ready, wide-blocks
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 4.15.0
+Stable tag: 4.16.0
 License: GNU General Public License v3.0 (or later)
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -101,6 +101,11 @@ Switch your entire site's look with one click using **8 pre-configured color pal
 * Nail Salon - Rose and blush pink palette with Cormorant Garamond headings for beauty businesses
 * Publicist - Indigo and violet tones with elegant Bodoni Moda serif for modern publications and blogs
 
+Prefer to mix your own look? Combine any of these with each other:
+
+* 6 color presets - Ocean, Forest, Plum, Terracotta, Berry and Graphite
+* 6 typography presets - Editorial, Elegant, Friendly, Contemporary, Slab and Neutral
+
 Change styles in **Appearance → Editor → Styles**
 
 = CSS Effects & Block Styles =
@@ -149,7 +154,7 @@ All effects are pure CSS, accessible, and optimized for performance. Apply via *
 
 = Technical Requirements =
 
-* WordPress 6.6 or higher
+* WordPress 7.1 or higher
 * PHP 8.0 or higher
 * Block theme architecture
 * Full Site Editing (FSE) support
@@ -211,6 +216,12 @@ Elayne is the full theme for general business and shop sites. A child theme such
 No. A style variation only changes the global design — colors, fonts, buttons. Your pages and content are untouched, and you can switch back at any time in Appearance → Editor → Styles.
 
 == Changelog ==
+
+= 4.16.0 - 12/29/26 =
+* ADDED: Six color presets (Ocean, Forest, Plum, Terracotta, Berry, Graphite) and six typography presets (Editorial, Elegant, Friendly, Contemporary, Slab, Neutral). They combine with each other and with any style variation under Appearance > Editor > Styles.
+* ADDED: The style-variations tag, license credits for eight bundled fonts, and a new theme screenshot of the default homepage.
+* ADDED: One shared WOFF2 file for Inter in place of two identical TTF files, and an unused Mona Sans file is gone: the installed theme is about 1.5 MB smaller.
+* FIXED: The homepage patterns no longer tell visitors to download Elayne or name an outdated WordPress version.
 
 = 4.15.0 - 11/26/26 =
 * CHANGED: Tested up to WordPress 7.2 (tested on 7.2-RC3 on the demo: all seven sites, the Site Editor, the front end and the pattern validator).
@@ -904,6 +915,54 @@ All fonts are self-hosted in the theme and licensed under the SIL Open Font Lice
 - **Weights:** Variable
 - **Variants:** Regular, Italic
 - **Used in:** Orange style variation
+
+### Inter
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Inter
+- **Variants:** Regular
+- **Used in:** Neutral typography preset; available in Bistro and Food & Beverage
+
+### Jost
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Jost
+- **Variants:** Regular, Italic
+- **Used in:** Store style variation, Elegant typography preset
+
+### Instrument Sans
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Instrument+Sans
+- **Variants:** Regular, Italic
+- **Used in:** Bistro style variation, Contemporary typography preset
+
+### Instrument Serif
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Instrument+Serif
+- **Variants:** Regular, Italic
+- **Used in:** Bistro style variation
+
+### Bricolage Grotesque
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Bricolage+Grotesque
+- **Variants:** Regular
+- **Used in:** Bistro style variation, Contemporary typography preset
+
+### Anton
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Anton
+- **Variants:** Regular
+- **Used in:** Food & Beverage style variation
+
+### Asap Condensed
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Asap+Condensed
+- **Variants:** Regular
+- **Used in:** Food & Beverage style variation
+
+### Orbitron
+- **License:** SIL Open Font License 1.1
+- **Source:** https://fonts.google.com/specimen/Orbitron
+- **Variants:** Regular
+- **Used in:** Food & Beverage style variation
 
 == Support ==
 
