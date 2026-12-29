@@ -18,13 +18,13 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"textColor":"base"} -->
-<p class="has-base-color has-text-color"><?php esc_html_e( 'Free on WordPress.org. Works with WordPress 7.0 and later.', 'elayne' ); ?></p>
+<p class="has-base-color has-text-color"><?php esc_html_e( 'Free on WordPress.org. No page builder needed.', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:buttons -->
 <div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"accent-light","textColor":"main"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-main-color has-accent-light-background-color has-text-color has-background wp-element-button" href="#"><?php esc_html_e( 'Download Elayne', 'elayne' ); ?></a></div>
+<div class="wp-block-button"><a class="wp-block-button__link has-main-color has-accent-light-background-color has-text-color has-background wp-element-button" href="#"><?php esc_html_e( 'Get started', 'elayne' ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
