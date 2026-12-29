@@ -92,6 +92,8 @@ For developer installation and setup, see [CONTRIBUTING.md](CONTRIBUTING.md)
 
 **8 style variations** — switch your entire site's look with one click in **Appearance → Editor → Styles**
 
+**12 mix-and-match presets** — 6 color palettes (Ocean, Forest, Plum, Terracotta, Berry, Graphite) and 6 font pairings (Editorial, Elegant, Friendly, Contemporary, Slab, Neutral) that combine freely
+
 **32+ CSS block styles** — interactive animations and effects with zero JavaScript, applied via the Styles panel in the block editor
 
 Browse the complete pattern library in **Appearance → Editor → Patterns**. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full pattern inventory and developer documentation.

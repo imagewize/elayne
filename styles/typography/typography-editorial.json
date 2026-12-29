@@ -1,0 +1,86 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Editorial",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Bodoni Moda",
+					"slug": "heading",
+					"fontFamily": "\"Bodoni Moda\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Bodoni Moda",
+							"fontWeight": "400 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/bodoni-moda/Bodoni-Moda.woff2"
+							]
+						},
+						{
+							"fontFamily": "Bodoni Moda",
+							"fontWeight": "400 900",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/bodoni-moda/Bodoni-Moda-Italic.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Open Sans",
+					"slug": "body",
+					"fontFamily": "\"Open Sans\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Open Sans",
+							"fontWeight": "300 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/Open-Sans.woff2"
+							]
+						},
+						{
+							"fontFamily": "Open Sans",
+							"fontWeight": "300 800",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/Open-Sans-Italic.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Bodoni Moda (Primary)",
+					"slug": "primary",
+					"fontFamily": "\"Bodoni Moda\", Georgia, serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|body"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "600",
+					"lineHeight": "1.15",
+					"letterSpacing": "-0.01em"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body"
+				}
+			}
+		}
+	}
+}

@@ -5,6 +5,22 @@ All notable changes to the Elayne WordPress theme will be documented in this fil
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.16.0] - 2026-12-29
+
+### Added
+- **Six color presets** in `styles/colors/`: Ocean, Forest, Plum, Terracotta, Berry and Graphite. Each defines the full colour contract and every checked text pair meets WCAG AA (4.5:1).
+- **Six typography presets** in `styles/typography/`: Editorial (Bodoni Moda + Open Sans), Elegant (Cormorant Garamond + Jost), Friendly (Quicksand + Open Sans), Contemporary (Bricolage Grotesque + Instrument Sans), Slab (Bitter + Open Sans) and Neutral (Inter). All use fonts the theme already bundled. They set the `heading`, `body` and `primary` font slugs, so patterns, site titles and cards follow.
+- `bin/check-colors.php` also checks palettes in subfolders of `styles/`.
+- `style-variations` tag in `style.css` and `readme.txt`.
+- `readme.txt` license credits for eight bundled fonts that had none: Inter, Jost, Instrument Sans, Instrument Serif, Bricolage Grotesque, Anton, Asap Condensed and Orbitron.
+- `screenshot.png` re-shot from the default homepage (`elayne/page-homepage`) in the default Ink & Sand style.
+- `assets/fonts/inter/Inter-Variable.woff2` (349 KB) replaces two identical 875 KB TTF copies in `bistro/` and `fandb/`. The unreferenced `assets/fonts/Mona-Sans.woff2` is removed. Together about 1.5 MB smaller. No pattern or style uses Inter by default; a site that picked Inter by hand under Bistro or Food & Beverage needs to select that variation again, because its saved styles point at the old file.
+
+### Fixed
+- `home-hero-mosaic` and `home-cta`: buttons read "Get started" and "See examples" instead of "Download Elayne" and "See the demos", so an inserted homepage no longer advertises the theme.
+- `home-cta` and `home-bold-cta`: removed "Works with WordPress 7.0 and later", outdated since 4.15.0 raised the minimum to 7.1.
+- `readme.txt` and `CONTRIBUTING.md` listed WordPress 6.6 as the minimum; both now say 7.1.
+
 ## [4.15.0] - 2026-11-26
 
 ### Changed

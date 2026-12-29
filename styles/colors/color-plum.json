@@ -1,0 +1,91 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Plum",
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"name": "Brand",
+					"slug": "primary",
+					"color": "#7E22CE"
+				},
+				{
+					"name": "Brand Accent",
+					"slug": "primary-accent",
+					"color": "#E6D5F7"
+				},
+				{
+					"name": "Brand Alt",
+					"slug": "primary-alt",
+					"color": "#2E1048"
+				},
+				{
+					"name": "Brand Alt Accent",
+					"slug": "primary-alt-accent",
+					"color": "#4C1D74"
+				},
+				{
+					"name": "On Primary",
+					"slug": "on-primary",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Accent",
+					"slug": "accent",
+					"color": "#7E22CE"
+				},
+				{
+					"name": "Accent Light",
+					"slug": "accent-light",
+					"color": "#D8B4FE"
+				},
+				{
+					"name": "Contrast",
+					"slug": "main",
+					"color": "#1B0F26"
+				},
+				{
+					"name": "Contrast Accent",
+					"slug": "main-accent",
+					"color": "#655A70"
+				},
+				{
+					"name": "Base",
+					"slug": "base",
+					"color": "#FFFFFF"
+				},
+				{
+					"name": "Base Accent",
+					"slug": "secondary",
+					"color": "#EADFF3"
+				},
+				{
+					"name": "Tint",
+					"slug": "tertiary",
+					"color": "#F8F4FB"
+				},
+				{
+					"name": "Border Light",
+					"slug": "border-light",
+					"color": "#ECE4F2"
+				},
+				{
+					"name": "Border Dark",
+					"slug": "border-dark",
+					"color": "#D2C5DD"
+				},
+				{
+					"name": "Accent Warm",
+					"slug": "accent-warm",
+					"color": "#BE185D"
+				},
+				{
+					"name": "Accent Warm Light",
+					"slug": "accent-warm-light",
+					"color": "#F9A8D4"
+				}
+			]
+		}
+	}
+}

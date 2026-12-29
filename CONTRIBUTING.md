@@ -4,7 +4,7 @@ Thank you for your interest in contributing to Elayne! This guide provides techn
 
 ## Technical Requirements
 
-- **WordPress 6.6+** required
+- **WordPress 7.1+** required
 - **PHP 8.0+** required
 - **Full Site Editing (FSE)** compatible
 - **Block theme** architecture
@@ -239,7 +239,16 @@ Elayne includes **8 pre-configured style variations** — switch your entire sit
 - **Publicist** - Indigo & violet with Bodoni Moda serif for publications & blogs
 - **Nail Salon** - Rose & warm-white with Cormorant Garamond/Quicksand fonts for beauty businesses
 
-Variations are defined in the `styles/` directory. Each includes color palette, typography settings, spacing scale, and shadow presets. To create a new style variation:
+### Color and typography presets
+
+Smaller presets change one thing and combine with each other and with any style variation:
+
+- `styles/colors/color-*.json` - palette only: Ocean, Forest, Plum, Terracotta, Berry, Graphite. Define every slug of the colour contract; `composer check:colors -- --report` checks this and prints contrast ratios.
+- `styles/typography/typography-*.json` - fonts only: Editorial, Elegant, Friendly, Contemporary, Slab, Neutral. Define the `heading`, `body` and `primary` font slugs, because patterns use all three.
+
+Keep each file to one concern: WordPress lists a file under Colors or Typography only when it contains nothing else. Keep the `color-` and `typography-` prefixes too, because a child theme file with the same basename replaces the parent's.
+
+Full variations are defined in the `styles/` directory. Each includes color palette, typography settings, spacing scale, and shadow presets. To create a new style variation:
 
 1. Create a new JSON file in `styles/` directory
 2. Define color palette, typography, and spacing

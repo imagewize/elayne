@@ -17,7 +17,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"align":"center","textColor":"accent-light","fontSize":"medium"} -->
-<p class="has-text-align-center has-accent-light-color has-text-color has-medium-font-size"><?php esc_html_e( 'Free on WordPress.org. Works with WordPress 7.0 and later.', 'elayne' ); ?></p>
+<p class="has-text-align-center has-accent-light-color has-text-color has-medium-font-size"><?php esc_html_e( 'Free on WordPress.org. No page builder needed.', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->

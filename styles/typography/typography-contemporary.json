@@ -1,0 +1,78 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Contemporary",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Bricolage Grotesque",
+					"slug": "heading",
+					"fontFamily": "\"Bricolage Grotesque\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Bricolage Grotesque",
+							"fontWeight": "200 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/bistro/bricolage-grotesque-variable.woff2"
+							],
+							"fontStretch": "75% 100%"
+						}
+					]
+				},
+				{
+					"name": "Instrument Sans",
+					"slug": "body",
+					"fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Instrument Sans",
+							"fontWeight": "400 700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/bistro/instrument-sans-variable.woff2"
+							]
+						},
+						{
+							"fontFamily": "Instrument Sans",
+							"fontWeight": "400 700",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/bistro/instrument-sans-italic-variable.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Bricolage Grotesque (Primary)",
+					"slug": "primary",
+					"fontFamily": "\"Bricolage Grotesque\", system-ui, sans-serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|body"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "700",
+					"lineHeight": "1.1",
+					"letterSpacing": "-0.02em"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body"
+				}
+			}
+		}
+	}
+}
