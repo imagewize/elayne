@@ -1,0 +1,86 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Elegant",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Cormorant Garamond",
+					"slug": "heading",
+					"fontFamily": "\"Cormorant Garamond\", Georgia, serif",
+					"fontFace": [
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontWeight": "300 700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/cormorant-garamond/CormorantGaramond-VariableFont_wght.woff2"
+							]
+						},
+						{
+							"fontFamily": "Cormorant Garamond",
+							"fontWeight": "300 700",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/cormorant-garamond/CormorantGaramond-Italic-VariableFont_wght.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Jost",
+					"slug": "body",
+					"fontFamily": "Jost, system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Jost",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/store/jost-v20-latin-variable.woff2"
+							]
+						},
+						{
+							"fontFamily": "Jost",
+							"fontWeight": "100 900",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/store/jost-v20-latin-italic-variable.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Cormorant Garamond (Primary)",
+					"slug": "primary",
+					"fontFamily": "\"Cormorant Garamond\", Georgia, serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|body"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "600",
+					"lineHeight": "1.15",
+					"letterSpacing": "-0.01em"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body"
+				}
+			}
+		}
+	}
+}

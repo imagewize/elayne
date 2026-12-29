@@ -45,7 +45,7 @@ $palette = array();
 
 // --- Variations define the contract ---
 
-$files = array_merge( is_file( "$root/theme.json" ) ? array( "$root/theme.json" ) : array(), glob( "$root/styles/*.json" ) );
+$files = array_merge( is_file( "$root/theme.json" ) ? array( "$root/theme.json" ) : array(), glob( "$root/styles/*.json" ), glob( "$root/styles/*/*.json" ) );
 
 foreach ( $files as $file ) {
 	$json  = json_decode( (string) file_get_contents( $file ), true );

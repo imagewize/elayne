@@ -1,0 +1,57 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Neutral",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Inter",
+					"slug": "heading",
+					"fontFamily": "Inter, system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Inter",
+							"fontWeight": "100 900",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/inter/Inter-Variable.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Inter",
+					"slug": "body",
+					"fontFamily": "Inter, system-ui, sans-serif"
+				},
+				{
+					"name": "Inter (Primary)",
+					"slug": "primary",
+					"fontFamily": "Inter, system-ui, sans-serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|body"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "650",
+					"lineHeight": "1.15",
+					"letterSpacing": "-0.02em"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body"
+				}
+			}
+		}
+	}
+}

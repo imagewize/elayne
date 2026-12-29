@@ -1,0 +1,77 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
+	"version": 3,
+	"title": "Friendly",
+	"settings": {
+		"typography": {
+			"fontFamilies": [
+				{
+					"name": "Quicksand",
+					"slug": "heading",
+					"fontFamily": "Quicksand, system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Quicksand",
+							"fontWeight": "300 700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/quicksand/Quicksand-VariableFont_wght.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Open Sans",
+					"slug": "body",
+					"fontFamily": "\"Open Sans\", system-ui, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Open Sans",
+							"fontWeight": "300 800",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/Open-Sans.woff2"
+							]
+						},
+						{
+							"fontFamily": "Open Sans",
+							"fontWeight": "300 800",
+							"fontStyle": "italic",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/Open-Sans-Italic.woff2"
+							]
+						}
+					]
+				},
+				{
+					"name": "Quicksand (Primary)",
+					"slug": "primary",
+					"fontFamily": "Quicksand, system-ui, sans-serif"
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontFamily": "var:preset|font-family|body"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|heading",
+					"fontWeight": "700",
+					"lineHeight": "1.2",
+					"letterSpacing": "-0.01em"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|body"
+				}
+			}
+		}
+	}
+}
