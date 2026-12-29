@@ -4,7 +4,7 @@ Tags: block-patterns, block-styles, blog, custom-colors, custom-logo, custom-men
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 4.16.0
+Stable tag: 5.0.0
 License: GNU General Public License v3.0 (or later)
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -28,10 +28,10 @@ Every demo below is a live Elayne site — pick the one closest to your business
 * Ready-to-Insert Page Patterns - Full-page compositions (Homepage, Agency Homepage, About, Contact, Services, plus Store Homepage, Shop, Cart, and Checkout) that assemble multiple section patterns in a single paste
 * 32 Interactive CSS Effects - Pure CSS animations for buttons, cards, images, and text
 * WooCommerce Integration - Custom product archive template with responsive 3-2-1 grid
-* 8 Style Variations - Complete design systems including Bistro, Food & Beverage, Spa & Wellness, Home Improvement, Nail Salon, and Publicist (Legal Blue deprecated in 4.13.0, see below)
+* 8 Style Variations - Complete design systems: Bistro, Bold, Food & Beverage, Home Improvement, Nail Salon, Publicist, Spa & Wellness and Store
 * Flexible Layout System - Multiple page & post layout options (centered, sidebar, wide)
 * Business/Corporate Focus - Professional patterns for modern businesses
-* Industry-Specific Content - Pattern sets optimized for spa & wellness, legal services, food & beverage, home improvement trades, nail salons, and publishing
+* Industry-Specific Content - Pattern sets optimized for spa & wellness, food & beverage, home improvement trades, nail salons, and publishing
 * Sophisticated Design - Clean, modern patterns with professional aesthetics
 * Conversion Optimization - Built-in patterns designed to convert visitors into customers
 * Full Site Editing (FSE) - Complete control over your site design
@@ -62,7 +62,6 @@ Elayne includes **140+ professionally designed patterns** across multiple catego
 
 **Industry Verticals:**
 * Spa & Wellness (14) - Treatment showcases, booking CTAs, wellness features, and product displays
-* Legal Services (7, deprecated in 4.13.0) - Attorney profiles, practice area showcases, case statistics, and professional contact patterns. Moved to the Elayne Legal child theme (https://github.com/imagewize/elayne-legal); the bundled copies are removed in 5.0.0.
 * Food & Beverage (17) - Restaurant and café patterns with hero, marquee, menu display, reservations, chef story, event grids, hours/location, and amenities. Includes Bistro (ink-blue editorial) and classic emerald/cream style variations
 * Home Improvement (9) - Full-site pattern set with header, hero, services grid, stats, emergency CTA, and footer
 * Nail Salon (7) - Hero with real photo, services grid, stats bar, why-us, testimonials, CTA, and contact patterns with rose palette
@@ -80,7 +79,6 @@ Browse the complete pattern library in **Appearance → Editor → Patterns**
 Elayne provides specialized pattern sets for specific industries:
 
 * **Spa & Wellness** - Relaxing color palettes, treatment showcases, booking CTAs, and product displays
-* **Legal Services** - Attorney profiles, practice area showcases, case statistics, and client testimonials optimized for law firms
 * **Food & Beverage** - Restaurant and café patterns with menu displays, hero sections, marquee strip, reservations, chef story, event grids, hours/location info, and testimonials. Includes two style variations: classic "Food & Beverage" (emerald/cream, Anton/Asap Condensed) and "Bistro" (ink-blue editorial palette, Bricolage Grotesque/Instrument Sans) for modern restaurants and wine bars
 * **Home Improvement** - Full-site pattern set for home improvement businesses: header, hero, services grid, stats bar, why-us, testimonials, emergency CTA, contact, and footer. The contact pattern integrates with Contact Form 7 (optional — placeholder fields shown when inactive).
 * **Nail Salon** - Full-site pattern set with hero (CC0 photo), services grid, stats bar, why-us, testimonials, booking CTA, and contact. Includes a dedicated rose & blush pink style variation with Cormorant Garamond headings.
@@ -90,14 +88,14 @@ Note: The product category and shop archive templates include an unconfigured at
 
 = Style Variations =
 
-Switch your entire site's look with one click using **8 pre-configured color palettes**:
+Switch your entire site's look with one click using **8 style variations** on top of the default Ink & Sand design:
 
-* Ink & Sand (Default) - Softer ink blue and warm sand tones
 * Bistro - Ink-blue editorial palette with Bricolage Grotesque and Instrument Sans for modern restaurants and wine bars
 * Food & Beverage - Emerald and cream with Anton/Asap Condensed fonts for restaurants and cafés
 * Home Improvement - Navy, amber, and emergency-red for trade service businesses
 * Spa & Wellness (Teal & Sage) - Soothing spa colors with elegant Cormorant Garamond serif
-* Legal Blue (deprecated in 4.13.0) - Professional navy blue and gold palette for law firms. Superseded by the Legal Blue and Legal Corporate variations in the Elayne Legal child theme.
+* Bold - Forest green on a light page with large, tight headings
+* Store - Editorial shop design with Cormorant Garamond and Jost
 * Nail Salon - Rose and blush pink palette with Cormorant Garamond headings for beauty businesses
 * Publicist - Indigo and violet tones with elegant Bodoni Moda serif for modern publications and blogs
 
@@ -161,7 +159,7 @@ All effects are pure CSS, accessible, and optimized for performance. Apply via *
 
 = Note on the Legal Patterns =
 
-The bundled legal patterns and the Legal Blue style variation are deprecated as of 4.13.0 and stay registered until 5.0.0. For law-firm sites, use the Elayne Legal child theme (https://github.com/imagewize/elayne-legal) — its patterns use the same slugs and win over the bundled ones.
+The legal patterns and the Legal Blue style variation were deprecated in 4.13.0 and removed in 5.0.0. For law firm sites, use the Elayne Legal child theme (https://github.com/imagewize/elayne-legal). Pages you already built with the old patterns keep working: their content is stored in your site, and the images they use still ship with Elayne.
 
 == Installation ==
 
@@ -216,6 +214,10 @@ Elayne is the full theme for general business and shop sites. A child theme such
 No. A style variation only changes the global design — colors, fonts, buttons. Your pages and content are untouched, and you can switch back at any time in Appearance → Editor → Styles.
 
 == Changelog ==
+
+= 5.0.0 - Unreleased =
+* REMOVED: The seven legal patterns and the Legal Blue style variation, deprecated since 4.13.0. Law firm sites can use the Elayne Legal child theme (https://github.com/imagewize/elayne-legal). Existing pages keep their content and images, and a site using Legal Blue keeps its saved colors.
+* FIXED: The theme screenshot is 178 KB instead of 579 KB.
 
 = 4.16.0 - 12/29/26 =
 * ADDED: Six color presets (Ocean, Forest, Plum, Terracotta, Berry, Graphite) and six typography presets (Editorial, Elegant, Friendly, Contemporary, Slab, Neutral). They combine with each other and with any style variation under Appearance > Editor > Styles.

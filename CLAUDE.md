@@ -316,13 +316,13 @@ Design prototypes and demo content for verticals live in a **separate private re
 - **Start new vertical/variant work from here**: read the prototype, then port it to block patterns (via the `elayne-pattern-generator` skill and the pt-cli scaffolding below). Do not copy prototype CSS or images into the theme verbatim.
 - **Prototype images are NOT shippable.** Unsplash is rejected by WP.org; replace with CC0/GPL images (WebP, <200KB, in `patterns/images/`) and document them in `readme.txt` before porting.
 - Never commit `elayne-content` files into this repo, and never hotlink its images.
-- **Legal vertical work happens in the `elayne-legal` child theme** (`~/code/elayne-legal`, `imagewize/elayne-legal`), not here. The `legal-*` patterns and legal style variations still bundled in this theme are slated for deprecation once the child theme reaches v1.0.0; do not add new legal patterns here.
+- **Legal vertical work happens in the `elayne-legal` child theme** (`~/code/elayne-legal`, `imagewize/elayne-legal`), not here. The `legal-*` patterns and the Legal Blue variation were removed here in 5.0.0 (their images stay, for existing pages); do not add new legal patterns here.
 
 ## Vertical Child Themes (`elayne-legal` and later)
 
 Elayne is getting lighter by moving verticals into **child themes** that require Elayne as the parent, instead of bundling every vertical here.
 
-- **Pilot:** `elayne-legal` (`~/code/elayne-legal`, `imagewize/elayne-legal`). It holds the `legal-*` patterns, the Legal Corporate and Legal Blue variations, the Source Serif 4 font, the header and footer, and its own `CHANGELOG.md`. At v1.1.0; the `legal-*` patterns were deprecated in Elayne 4.13.0 and are removed in 5.0.0.
+- **Pilot:** `elayne-legal` (`~/code/elayne-legal`, `imagewize/elayne-legal`). It holds the `legal-*` patterns, the Legal Corporate and Legal Blue variations, the Source Serif 4 font, the header and footer, and its own `CHANGELOG.md`. At v1.2.0; the `legal-*` patterns were removed from Elayne in 5.0.0.
 - **Child anatomy:** `style.css` with `Template: elayne`, `patterns/`, `styles/`, `parts/header.html` and `parts/footer.html`, `assets/` (fonts, block-style CSS, JS), `functions.php`. Pattern slugs stay `elayne/<vertical>-*` (the child's copy wins over the parent's while both exist); the text domain is the child's own (`elayne-legal`).
 - **Asset URLs:** vertical-only images use `get_stylesheet_directory_uri()`; images shared across verticals (avatars, icons) stay in this theme and use `get_template_directory_uri()`. A variation's `file:./assets/fonts/...` paths resolve against the child, so it must bundle every font its variation declares, including Open Sans and Mona Sans.
 - **Template parts:** this theme's template patterns hard-code `"theme":"elayne"` on `wp:template-part` blocks (the compliance checker requires it), so a child's own parts are never reached by default. The child's `functions.php` retargets that attribute on `render_block_data`. Keep the attribute here.

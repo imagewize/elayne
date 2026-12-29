@@ -59,11 +59,10 @@ elayne/
 │   └── styles/         # Block-specific styles
 ├── languages/          # Translation files
 ├── parts/              # Template parts (header, footer)
-├── patterns/           # Block patterns (143 patterns, incl. 24 WooCommerce)
+├── patterns/           # Block patterns (154 patterns, incl. 24 WooCommerce)
 │   ├── images/         # Pattern-specific images
-│   │   ├── legal/      # Legal vertical images
+│   │   ├── legal/      # Kept for pages built with the legal patterns removed in 5.0.0
 │   │   └── spa/        # Spa/wellness vertical images
-│   ├── legal-*.php     # Legal industry patterns
 │   ├── spa-*.php       # Spa/wellness industry patterns
 │   └── *.php           # General patterns
 ├── templates/          # Page templates (index, single, page)
@@ -93,7 +92,7 @@ Elayne includes **140+ professionally designed patterns** across multiple catego
 
 > Pages includes 8 ready-to-insert **page patterns** — full-page compositions like Agency About, Generic Contact, Main Site Homepage, and Agency Services that assemble multiple section patterns into one paste, per the Composite page patterns rule in `CLAUDE.md` — alongside the 8 per-template wrapper patterns that back `templates/*.html`.
 
-**Industry Verticals:** Spa & Wellness (14) • Legal Services (7) • Food & Beverage (17) • Home Improvement (9) • Nail Salon (7)
+**Industry Verticals:** Spa & Wellness (14) • Food & Beverage (17) • Home Improvement (9) • Nail Salon (7)
 
 **WooCommerce Store:** 24 patterns covering the full shopping journey — shop landing, category archives, product detail pages, cart, checkout, and more (requires WooCommerce plugin)
 
@@ -122,7 +121,6 @@ Elayne registers custom pattern categories for better organization:
 Elayne provides specialized pattern sets for specific industries:
 
 - **Food & Beverage** - Restaurant and café patterns with hero, marquee strip, menu display, reservations, chef story, event grids, hours/location info, testimonials, and specialized header with top bar (17 patterns). Includes two style variations: classic "Food & Beverage" (emerald/cream, Anton/Asap Condensed) and "Bistro" (ink-blue editorial palette, Bricolage Grotesque/Instrument Sans/Instrument Serif) for modern restaurants and wine bars
-- **Legal Services** - Professional attorney profiles, practice area showcases, case statistics, client testimonials, and contact patterns optimized for law firms (7 patterns)
 - **Home Improvement** - Full-site pattern set for home improvement businesses: header, hero, services grid, stats bar, why-us, testimonials, emergency CTA, contact, and footer (9 patterns). Includes a navy/amber style variation with emergency-red accents
 - **Spa & Wellness** - Relaxing color palettes, treatment showcases, booking CTAs, and wellness posts (14 patterns)
 - **Nail Salon** - Elegant rose/blush pattern set for nail studios: hero, services grid, stats bar, why-us, testimonials, booking CTA, and contact (7 patterns). Includes a "Nail Salon" style variation with Cormorant Garamond/Quicksand fonts and a rose & warm-white color palette
@@ -206,36 +204,34 @@ For patterns with full-width backgrounds (`align="full"`), apply horizontal padd
 When creating patterns for specific industries:
 
 1. **Naming Convention**: Use prefix format: `{industry}-{pattern-type}.php`
-   - Examples: `legal-hero.php`, `spa-services.php`, `legal-testimonials.php`
+   - Examples: `nail-salon-hero.php`, `spa-services.php`
    - **Exception — Home Improvement**: Files, slugs, CSS classes, and the style JSON are all named `plumbing-*` internally (e.g. `plumbing-hero.php`, `elayne/plumbing-hero`, `styles/plumbing.json`). The display label was renamed to "Home Improvement" in May 2026; internal identifiers were intentionally kept to avoid database migration.
 
 2. **Image Organization**: Store images in `patterns/images/{industry}/`
-   - Legal: `patterns/images/legal/`
    - Spa: `patterns/images/spa/`
 
 3. **Pattern Metadata**: Include industry in pattern categories
    ```php
    /**
-    * Title: Legal Hero Section
-    * Slug: elayne/legal-hero
+    * Title: Spa Hero Section
+    * Slug: elayne/spa-hero
     * Categories: hero
     */
    ```
 
 4. **Color Schemes**: Consider industry-appropriate colors from style variations
-   - Legal: Professional neutrals (Ink & Sand, Gray & Gold)
    - Spa: Calming tones (Spa & Wellness variation)
 
 ## Style Variations
 
-Elayne includes **8 pre-configured style variations** — switch your entire site's look with one click in **Appearance → Editor → Styles**:
+Elayne includes **8 style variations** on top of the default Ink & Sand design — switch your entire site's look with one click in **Appearance → Editor → Styles**:
 
-- **Ink & Sand** (Default) - Modern, clean aesthetic
 - **Bistro** - Ink-blue editorial palette with Bricolage Grotesque & Instrument Sans for modern restaurants and wine bars
 - **Food & Beverage** - Emerald & cream with Anton/Asap Condensed fonts
 - **Home Improvement** - Navy, amber & emergency-red for trade service businesses
 - **Spa & Wellness** (Teal & Sage) - Calming, wellness-focused
-- **Legal Blue** - Professional, trustworthy
+- **Bold** - Forest green with large, tight headings
+- **Store** - Editorial shop design with Cormorant Garamond and Jost
 - **Publicist** - Indigo & violet with Bodoni Moda serif for publications & blogs
 - **Nail Salon** - Rose & warm-white with Cormorant Garamond/Quicksand fonts for beauty businesses
 

@@ -276,7 +276,7 @@ function elayne_pattern_categories() {
 		'elayne/page-layouts'   => array( 'label' => __( 'Page Layouts', 'elayne' ) ),
 		'elayne/posts'          => array( 'label' => __( 'Posts', 'elayne' ) ),
 		'elayne/spa'            => array( 'label' => __( 'Spa & Wellness', 'elayne' ) ),
-		'elayne/legal'          => array( 'label' => __( 'Legal Services', 'elayne' ) ),
+		'elayne/legal'          => array( 'label' => __( 'Legal Services', 'elayne' ) ), // Used by the Elayne Legal child theme, which does not register it.
 		'elayne/plumbing'       => array( 'label' => __( 'Home Improvement', 'elayne' ) ), // slug kept as 'plumbing' intentionally — renaming would require a DB migration.
 		'elayne/fintech'        => array( 'label' => __( 'Fintech & Technology', 'elayne' ) ),
 		'elayne/salon'          => array( 'label' => __( 'Beauty & Salon', 'elayne' ) ),

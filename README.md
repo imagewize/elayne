@@ -86,9 +86,9 @@ For developer installation and setup, see [CONTRIBUTING.md](CONTRIBUTING.md)
 
 **Page Layouts** — full-page compositions that assemble multiple section patterns into a single ready-to-insert page, so you go from blank canvas to a finished page in one paste: Agency About, Generic Contact, Main Site Homepage, and Agency Services, plus Store-specific Homepage, Shop, Cart, and Checkout compositions.
 
-**Industry verticals** with complete, ready-to-use pattern sets: Food & Beverage • Legal Services • Home Improvement • Spa & Wellness • Nail Salon • WooCommerce Store
+**Industry verticals** with complete, ready-to-use pattern sets: Food & Beverage • Home Improvement • Spa & Wellness • Nail Salon • WooCommerce Store
 
-**Vertical child themes:** Elayne is large, so new industry verticals now ship as separate child themes that require Elayne as the parent. Elayne itself keeps working exactly as before and stays on WordPress.org; no new vertical pattern sets will be added here. The legal patterns bundled in this theme stay for now and will be deprecated in a later release. See [Vertical Child Themes](#vertical-child-themes).
+**Vertical child themes:** Elayne is large, so new industry verticals now ship as separate child themes that require Elayne as the parent. Elayne itself keeps working exactly as before and stays on WordPress.org; no new vertical pattern sets will be added here. The legal patterns moved to Elayne Legal and were removed here in 5.0.0. See [Vertical Child Themes](#vertical-child-themes).
 
 **8 style variations** — switch your entire site's look with one click in **Appearance → Editor → Styles**
 
@@ -104,7 +104,7 @@ A child theme adds one vertical's design on top of Elayne: its own patterns, sty
 
 | Child theme | Vertical | Status | Install |
 | --- | --- | --- | --- |
-| [Elayne Legal](https://github.com/imagewize/elayne-legal) | Law firms | v1.0.0, public | `composer require imagewize/elayne-legal` or the zip from GitHub releases |
+| [Elayne Legal](https://github.com/imagewize/elayne-legal) | Law firms | v1.2.0, public | `composer require imagewize/elayne-legal` or the zip from GitHub releases |
 
 Child themes are not listed on WordPress.org. Install Elayne first, then the child, and activate the child under **Appearance → Themes**. Pattern slugs stay `elayne/<vertical>-*`, so a child's patterns replace the ones still bundled here. Developers: see [CONTRIBUTING.md](CONTRIBUTING.md) and `CLAUDE.md` for the child anatomy and validation workflow.
 
