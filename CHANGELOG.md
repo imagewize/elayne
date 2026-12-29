@@ -5,10 +5,20 @@ All notable changes to the Elayne WordPress theme will be documented in this fil
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [5.0.0] - Unreleased
+
+### Removed
+- The bundled legal patterns `elayne/legal-about-intro`, `elayne/legal-contact`, `elayne/legal-services`, `elayne/legal-stats`, `elayne/legal-team`, `elayne/legal-testimonials` and `elayne/hero-cover-slanted-legal`, and the `Legal Blue` style variation (`styles/legal-blue.json`). All were deprecated in 4.13.0. Law firm sites should use the [Elayne Legal](https://github.com/imagewize/elayne-legal) child theme.
+
+Kept on purpose:
+- `patterns/images/legal/` and the `.legal-hero-split-*` rules in `style.css`, because pages built with the old patterns still load them.
+- The `elayne/legal` pattern category, because Elayne Legal uses it without registering it.
+
+Upgrade notes: inserted patterns are copies, so existing pages keep their content. A site that uses Legal Blue keeps its saved colors, but cannot pick the variation again. A template or page that refers to one of these patterns by slug, instead of holding its blocks, shows nothing in that place unless Elayne Legal is active; it provides five of the seven slugs (not `legal-services` or `hero-cover-slanted-legal`).
 
 ### Fixed
 - `screenshot.png` is 178 KB instead of 579 KB, below the 500 KB limit Theme Check warns about.
+- `readme.txt` and `CONTRIBUTING.md` list the actual eight style variations; Bold and Store were missing.
 
 ## [4.16.0] - 2026-12-29
 
