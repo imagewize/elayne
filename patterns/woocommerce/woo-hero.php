@@ -16,8 +16,8 @@
 ?>
 <!-- wp:columns {"metadata":{"categories":["elayne/woocommerce"],"patternName":"elayne/woocommerce/woo-hero","name":"Store Hero"},"className":"alignfull","style":{"spacing":{"blockGap":{"top":"0","left":"0"}}}} -->
 <div class="wp-block-columns alignfull"><!-- wp:column {"verticalAlignment":"stretch","style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large","right":"var:preset|spacing|x-large","bottom":"var:preset|spacing|xx-large","left":"var:preset|spacing|x-large"}}},"backgroundColor":"main"} -->
-<div class="wp-block-column is-vertically-aligned-stretch has-main-background-color has-background" style="padding-top:var(--wp--preset--spacing--xx-large);padding-right:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--xx-large);padding-left:var(--wp--preset--spacing--x-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"className":"elayne-hero-eyebrow-row","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<div class="wp-block-column is-vertically-aligned-stretch has-main-background-color has-background" style="padding-top:var(--wp--preset--spacing--xx-large);padding-right:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--xx-large);padding-left:var(--wp--preset--spacing--x-large)"><!-- wp:group {"metadata":{"name":"Hero Content"},"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Eyebrow Row"},"className":"elayne-hero-eyebrow-row","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group elayne-hero-eyebrow-row"><!-- wp:separator {"className":"elayne-hero-eyebrow-line","backgroundColor":"accent-light"} -->
 <hr class="wp-block-separator has-text-color has-accent-light-color has-alpha-channel-opacity has-accent-light-background-color has-background elayne-hero-eyebrow-line"/>
 <!-- /wp:separator -->
@@ -31,7 +31,7 @@
 <h1 class="wp-block-heading has-base-color has-text-color has-heading-font-family has-xx-large-font-size" style="margin-top:0;margin-bottom:0;font-style:normal;font-weight:300;letter-spacing:-0.01em;line-height:1.05"><?php esc_html_e( 'Refined', 'elayne' ); ?><br><em style="color:var(--elayne-accent-light)"><?php esc_html_e( 'Elegance', 'elayne' ); ?></em><br><?php esc_html_e( 'Defined', 'elayne' ); ?></h1>
 <!-- /wp:heading -->
 
-<!-- wp:group {"className":"elayne-hero-desc","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Hero Description"},"className":"elayne-hero-desc","layout":{"type":"default"}} -->
 <div class="wp-block-group elayne-hero-desc"><!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"typography":{"fontWeight":"300","lineHeight":"1.8"}},"textColor":"base","fontSize":"small"} -->
 <p class="has-base-color has-text-color has-small-font-size" style="margin-top:0;margin-bottom:0;font-weight:300;line-height:1.8"><?php esc_html_e( 'Premium professional accessories crafted for the discerning practitioner. Where function meets uncompromising sophistication.', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
@@ -56,7 +56,7 @@
 <!-- /wp:paragraph --></div></div>
 <!-- /wp:cover -->
 
-<!-- wp:group {"className":"is-layout-flex wp-block-group-is-layout-flex","style":{"spacing":{"padding":{"top":"var:preset|spacing|x-small","right":"var:preset|spacing|x-large","bottom":"var:preset|spacing|x-small","left":"var:preset|spacing|x-large"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","justifyContent":"space-between","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<!-- wp:group {"metadata":{"name":"Hero Bottom Strip"},"className":"is-layout-flex wp-block-group-is-layout-flex","style":{"spacing":{"padding":{"top":"var:preset|spacing|x-small","right":"var:preset|spacing|x-large","bottom":"var:preset|spacing|x-small","left":"var:preset|spacing|x-large"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","justifyContent":"space-between","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group is-layout-flex wp-block-group-is-layout-flex" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--x-small);padding-right:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--x-small);padding-left:var(--wp--preset--spacing--x-large)"><!-- wp:paragraph {"style":{"typography":{"fontStyle":"italic","fontWeight":"400"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"main-accent","fontSize":"medium"} -->
 <p class="has-main-accent-color has-text-color has-medium-font-size" style="margin-top:0;margin-bottom:0;font-style:italic;font-weight:400"><?php esc_html_e( 'Artisan crafted since 2018', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
