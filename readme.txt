@@ -4,7 +4,7 @@ Tags: block-patterns, block-styles, blog, custom-colors, custom-logo, custom-men
 Requires at least: 7.1
 Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 4.16.0
+Stable tag: 4.16.1
 License: GNU General Public License v3.0 (or later)
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -216,6 +216,10 @@ Elayne is the full theme for general business and shop sites. A child theme such
 No. A style variation only changes the global design — colors, fonts, buttons. Your pages and content are untouched, and you can switch back at any time in Appearance → Editor → Styles.
 
 == Changelog ==
+
+= 4.16.1 - 01/02/27 =
+* ADDED: Every group in templates, parts and patterns is named (metadata.name), so the Site Editor's List View shows meaningful labels instead of "Group". The site itself looks the same.
+* FIXED: screenshot.png is 178 KB instead of 579 KB, below the 500 KB limit Theme Check warns about.
 
 = 4.16.0 - 12/29/26 =
 * ADDED: Six color presets (Ocean, Forest, Plum, Terracotta, Berry, Graphite) and six typography presets (Editorial, Elegant, Friendly, Contemporary, Slab, Neutral). They combine with each other and with any style variation under Appearance > Editor > Styles.
