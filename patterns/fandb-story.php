@@ -36,7 +36,7 @@
 <!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"typography":{"fontSize":"var:preset|font-size|medium","lineHeight":"1.55"},"color":{"text":"var:preset|color|main"}}} -->
 <p class="has-text-color" style="color:var(--wp--preset--color--main);margin-top:0;margin-bottom:0;font-size:var(--wp--preset--font-size--medium);line-height:1.55"><?php esc_html_e( 'Our kitchen is built around a single wood-fired hearth and an unreasonable obsession with provenance — vegetables from the urban farm three streets over, fish from the morning market, sourdough from our own starter.', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","flexWrap":"nowrap","orientation":"vertical"}} -->
+<!-- wp:group {"metadata":{"name":"Signature"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small","margin":{"top":"0","bottom":"0"}}},"layout":{"type":"flex","flexWrap":"nowrap","orientation":"vertical"}} -->
 <div class="wp-block-group" style="margin-top:0;margin-bottom:0"><!-- wp:paragraph {"className":"fandb-sig-name","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 <p class="fandb-sig-name" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Alexandra Reyes', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

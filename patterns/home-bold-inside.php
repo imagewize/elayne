@@ -10,8 +10,8 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"elayne/home-bold-inside","name":"Home Bold Bento Features"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|x-large","bottom":"var:preset|spacing|xx-large"},"margin":{"top":"0","bottom":"0"}}},"align":"full","anchor":"inside","backgroundColor":"tertiary","layout":{"type":"default"}} -->
-<div id="inside" class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"align":"wide","className":"is-style-home-bold-head","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"default"}} -->
+<div id="inside" class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"metadata":{"name":"Inside"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Inside Header"},"align":"wide","className":"is-style-home-bold-head","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide is-style-home-bold-head"><!-- wp:heading {"fontSize":"x-large"} -->
 <h2 class="wp-block-heading has-x-large-font-size"><?php esc_html_e( 'Everything a small business site needs, already designed', 'elayne' ); ?></h2>
 <!-- /wp:heading -->
@@ -21,8 +21,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","className":"is-style-home-bold-bento","layout":{"type":"default"}} -->
-<div class="wp-block-group alignwide is-style-home-bold-bento"><!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-4","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Bento Grid"},"align":"wide","className":"is-style-home-bold-bento","layout":{"type":"default"}} -->
+<div class="wp-block-group alignwide is-style-home-bold-bento"><!-- wp:group {"metadata":{"name":"Patterns Cell"},"className":"is-style-home-bold-cell home-bold-span-4","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-cell home-bold-span-4 has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"home-bold-icon"} -->
 <figure class="wp-block-image size-full home-bold-icon"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/icon-patterns.svg" alt=""/></figure>
 <!-- /wp:image -->
@@ -42,8 +42,8 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-8 home-bold-cell-split","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-home-bold-cell home-bold-span-8 home-bold-cell-split has-base-background-color has-background"><!-- wp:group {"className":"home-bold-cell-text","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Style Variations Cell"},"className":"is-style-home-bold-cell home-bold-span-8 home-bold-cell-split","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-home-bold-cell home-bold-span-8 home-bold-cell-split has-base-background-color has-background"><!-- wp:group {"metadata":{"name":"Style Variations Cell Text"},"className":"home-bold-cell-text","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-cell-text"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"home-bold-icon"} -->
 <figure class="wp-block-image size-full home-bold-icon"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/icon-styles.svg" alt=""/></figure>
 <!-- /wp:image -->
@@ -75,15 +75,15 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-stage home-bold-stage-peek","backgroundColor":"primary","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Style Preview"},"className":"is-style-home-bold-stage home-bold-stage-peek","backgroundColor":"primary","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-stage home-bold-stage-peek has-primary-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/demo-style-preview.webp" alt="<?php echo esc_attr__( 'Preview of a page in the Bistro style', 'elayne' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-7 home-bold-cell-split","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
-<div class="wp-block-group is-style-home-bold-cell home-bold-span-7 home-bold-cell-split has-base-background-color has-background"><!-- wp:group {"className":"home-bold-cell-text","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Shop Cell"},"className":"is-style-home-bold-cell home-bold-span-7 home-bold-cell-split","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group is-style-home-bold-cell home-bold-span-7 home-bold-cell-split has-base-background-color has-background"><!-- wp:group {"metadata":{"name":"Shop Cell Text"},"className":"home-bold-cell-text","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-cell-text"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"home-bold-icon"} -->
 <figure class="wp-block-image size-full home-bold-icon"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/icon-shop.svg" alt=""/></figure>
 <!-- /wp:image -->
@@ -103,14 +103,14 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-stage home-bold-stage-shot","backgroundColor":"primary-alt","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Shop Preview"},"className":"is-style-home-bold-stage home-bold-stage-shot","backgroundColor":"primary-alt","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-stage home-bold-stage-shot has-primary-alt-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/store/leather-bag.webp" alt="<?php echo esc_attr__( 'A leather bag with a tie and notebook', 'elayne' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-5","backgroundColor":"primary","textColor":"on-primary","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Blocks Cell"},"className":"is-style-home-bold-cell home-bold-span-5","backgroundColor":"primary","textColor":"on-primary","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-cell home-bold-span-5 has-on-primary-color has-primary-background-color has-text-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"home-bold-icon"} -->
 <figure class="wp-block-image size-full home-bold-icon"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/icon-blocks-white.svg" alt=""/></figure>
 <!-- /wp:image -->
@@ -130,7 +130,7 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-4 home-bold-cell-short","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Fast by Default Cell"},"className":"is-style-home-bold-cell home-bold-span-4 home-bold-cell-short","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-cell home-bold-span-4 home-bold-cell-short has-base-background-color has-background"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Fast by default', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -140,7 +140,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-4 home-bold-cell-short","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Readable in Every Style Cell"},"className":"is-style-home-bold-cell home-bold-span-4 home-bold-cell-short","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-cell home-bold-span-4 home-bold-cell-short has-base-background-color has-background"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Readable in every style', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -150,7 +150,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-cell home-bold-span-4 home-bold-cell-short","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Ready to Translate Cell"},"className":"is-style-home-bold-cell home-bold-span-4 home-bold-cell-short","backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-cell home-bold-span-4 home-bold-cell-short has-base-background-color has-background"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Ready to translate', 'elayne' ); ?></h3>
 <!-- /wp:heading -->

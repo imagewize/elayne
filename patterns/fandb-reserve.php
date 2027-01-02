@@ -30,7 +30,7 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
 <!-- wp:column {"width":"45%","className":"fandb-hours-table","style":{"spacing":{"blockGap":"0"}}} -->
-<div class="wp-block-column fandb-hours-table" style="flex-basis:45%"><!-- wp:group {"className":"fandb-hours-row","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-column fandb-hours-table" style="flex-basis:45%"><!-- wp:group {"metadata":{"name":"Hours Row 1"},"className":"fandb-hours-row","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group fandb-hours-row" style="margin-top:0;margin-bottom:0"><!-- wp:paragraph {"className":"fandb-hours-day","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 <p class="fandb-hours-day" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Mon – Wed', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -41,7 +41,7 @@
 <p class="fandb-hours-time" style="margin-top:0;margin-bottom:0"><?php esc_html_e( '8:00 – 23:00', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"fandb-hours-row fandb-hours-today","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Hours Row 2"},"className":"fandb-hours-row fandb-hours-today","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group fandb-hours-row fandb-hours-today" style="margin-top:0;margin-bottom:0"><!-- wp:paragraph {"className":"fandb-hours-day","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 <p class="fandb-hours-day" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Thursday', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -52,7 +52,7 @@
 <p class="fandb-hours-time" style="margin-top:0;margin-bottom:0"><?php esc_html_e( '8:00 – 24:00 · Today', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"fandb-hours-row","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Hours Row 3"},"className":"fandb-hours-row","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group fandb-hours-row" style="margin-top:0;margin-bottom:0"><!-- wp:paragraph {"className":"fandb-hours-day","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 <p class="fandb-hours-day" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Fri – Sat', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -63,7 +63,7 @@
 <p class="fandb-hours-time" style="margin-top:0;margin-bottom:0"><?php esc_html_e( '8:00 – 01:00', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"fandb-hours-row","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Hours Row 4"},"className":"fandb-hours-row","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group fandb-hours-row" style="margin-top:0;margin-bottom:0"><!-- wp:paragraph {"className":"fandb-hours-day","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 <p class="fandb-hours-day" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Sunday', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -74,7 +74,7 @@
 <p class="fandb-hours-time" style="margin-top:0;margin-bottom:0"><?php esc_html_e( '9:00 – 22:00 · Brunch only', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"fandb-hours-row fandb-hours-closed","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Hours Row 5"},"className":"fandb-hours-row fandb-hours-closed","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group fandb-hours-row fandb-hours-closed" style="margin-top:0;margin-bottom:0"><!-- wp:paragraph {"className":"fandb-hours-day","style":{"spacing":{"margin":{"top":"0","bottom":"0"}}}} -->
 <p class="fandb-hours-day" style="margin-top:0;margin-bottom:0"><?php esc_html_e( 'Holidays', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

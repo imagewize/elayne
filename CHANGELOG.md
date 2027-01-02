@@ -5,7 +5,10 @@ All notable changes to the Elayne WordPress theme will be documented in this fil
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [4.16.1] - 2027-01-02
+
+### Added
+- **Named groups in the editor.** Every group in the templates, template parts and patterns now carries a `metadata.name`, so the editor's List View shows "Content Area", "Event Card 1" and friends instead of "Group". The site itself looks the same.
 
 ### Fixed
 - `screenshot.png` is 178 KB instead of 579 KB, below the 500 KB limit Theme Check warns about.

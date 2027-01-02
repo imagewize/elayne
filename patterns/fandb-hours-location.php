@@ -15,12 +15,12 @@
 
 	<!-- wp:columns {"align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|large","left":"var:preset|spacing|x-large"}}}} -->
 	<div class="wp-block-columns alignwide"><!-- wp:column {"width":"50%"} -->
-		<div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
+		<div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"metadata":{"name":"Hours Column"},"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group"><!-- wp:heading {"level":3,"textColor":"primary","fontFamily":"decorative","fontSize":"medium"} -->
 				<h3 class="wp-block-heading has-primary-color has-text-color has-decorative-font-family has-medium-font-size"><?php esc_html_e( 'Hours of Operation', 'elayne' ); ?></h3>
 				<!-- /wp:heading -->
 
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
+				<!-- wp:group {"metadata":{"name":"Hours List"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group"><!-- wp:paragraph {"textColor":"main","fontFamily":"body","fontSize":"base"} -->
 					<p class="has-main-color has-text-color has-body-font-family has-base-font-size"><?php echo wp_kses_post( __( '<strong>Monday – Friday</strong><br>11:00 AM – 10:00 PM', 'elayne' ) ); ?></p>
 					<!-- /wp:paragraph -->
@@ -48,7 +48,7 @@
 				<h3 class="wp-block-heading has-primary-color has-text-color has-decorative-font-family has-medium-font-size"><?php esc_html_e( 'Contact Information', 'elayne' ); ?></h3>
 				<!-- /wp:heading -->
 
-				<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
+				<!-- wp:group {"metadata":{"name":"Contact Info"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group"><!-- wp:paragraph {"textColor":"main","fontFamily":"body","fontSize":"base"} -->
 					<p class="has-main-color has-text-color has-body-font-family has-base-font-size"><?php echo wp_kses_post( __( '<strong>Phone</strong><br>(555) 123-4567', 'elayne' ) ); ?></p>
 					<!-- /wp:paragraph -->
@@ -78,7 +78,7 @@
 		<!-- /wp:column -->
 
 		<!-- wp:column {"width":"50%"} -->
-		<div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
+		<div class="wp-block-column" style="flex-basis:50%"><!-- wp:group {"metadata":{"name":"Location Column"},"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
 			<div class="wp-block-group"><!-- wp:heading {"level":3,"textColor":"primary","fontFamily":"decorative","fontSize":"medium"} -->
 				<h3 class="wp-block-heading has-primary-color has-text-color has-decorative-font-family has-medium-font-size"><?php esc_html_e( 'Location', 'elayne' ); ?></h3>
 				<!-- /wp:heading -->
@@ -87,7 +87,7 @@
 				<p class="has-main-accent-color has-text-color has-body-font-family has-small-font-size"><?php esc_html_e( 'We\'re located in the heart of downtown, easily accessible by public transit and with nearby parking options available.', 'elayne' ); ?></p>
 				<!-- /wp:paragraph -->
 
-				<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|medium","bottom":"var:preset|spacing|medium","left":"var:preset|spacing|medium","right":"var:preset|spacing|medium"},"blockGap":"var:preset|spacing|small"},"border":{"radius":"8px","width":"2px"}},"borderColor":"border-light","backgroundColor":"base","layout":{"type":"constrained"}} -->
+				<!-- wp:group {"metadata":{"name":"Map Placeholder"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|medium","bottom":"var:preset|spacing|medium","left":"var:preset|spacing|medium","right":"var:preset|spacing|medium"},"blockGap":"var:preset|spacing|small"},"border":{"radius":"8px","width":"2px"}},"borderColor":"border-light","backgroundColor":"base","layout":{"type":"constrained"}} -->
 				<div class="wp-block-group has-border-color has-border-light-border-color has-base-background-color has-background" style="border-width:2px;border-radius:8px;padding-top:var(--wp--preset--spacing--medium);padding-right:var(--wp--preset--spacing--medium);padding-bottom:var(--wp--preset--spacing--medium);padding-left:var(--wp--preset--spacing--medium)"><!-- wp:paragraph {"align":"center","textColor":"main-accent","fontFamily":"body","fontSize":"x-small"} -->
 					<p class="has-text-align-center has-main-accent-color has-text-color has-body-font-family has-x-small-font-size"><?php echo wp_kses_post( __( '<em>Map placeholder</em><br>Replace this section with your Google Maps embed or preferred map solution', 'elayne' ) ); ?></p>
 					<!-- /wp:paragraph -->

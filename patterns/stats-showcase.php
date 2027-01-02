@@ -50,7 +50,7 @@
 <figure class="wp-block-image size-full is-style-rounded-full is-avatar is-style-rounded"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/avatar-2.webp" alt=""/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","orientation":"vertical"}} -->
+<!-- wp:group {"metadata":{"name":"Testimonial Content"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","orientation":"vertical"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"textColor":"tertiary","fontSize":"small"} -->
 <p class="has-tertiary-color has-text-color has-small-font-size"><?php esc_html_e( 'Elayne completely transformed how we build WordPress sites. The pattern library is incredible and performance is unmatched.', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

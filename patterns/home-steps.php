@@ -11,7 +11,7 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"elayne/home-steps","name":"Home Three Steps"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|x-large","bottom":"var:preset|spacing|x-large"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--x-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--x-large);padding-bottom:var(--wp--preset--spacing--x-large)"><!-- wp:group {"metadata":{"name":"Steps"},"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:columns {"verticalAlignment":"bottom","align":"wide","style":{"spacing":{"blockGap":{"top":"var:preset|spacing|large","left":"var:preset|spacing|large"}}}} -->
 <div class="wp-block-columns alignwide are-vertically-aligned-bottom"><!-- wp:column {"verticalAlignment":"bottom","width":"42%"} -->
 <div class="wp-block-column is-vertically-aligned-bottom" style="flex-basis:42%"><!-- wp:heading {"fontSize":"large"} -->
@@ -26,8 +26,8 @@
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
-<!-- wp:group {"align":"wide","className":"is-style-home-steps elayne-reveal-sequence","style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
-<div class="wp-block-group alignwide is-style-home-steps elayne-reveal-sequence"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Steps Grid"},"align":"wide","className":"is-style-home-steps elayne-reveal-sequence","style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
+<div class="wp-block-group alignwide is-style-home-steps elayne-reveal-sequence"><!-- wp:group {"metadata":{"name":"Step 1 - Pick a Style"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"textColor":"accent","fontSize":"medium"} -->
 <p class="has-accent-color has-text-color has-medium-font-size"><?php esc_html_e( '1', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -41,7 +41,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Step 2 - Insert a Page"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"textColor":"accent","fontSize":"medium"} -->
 <p class="has-accent-color has-text-color has-medium-font-size"><?php esc_html_e( '2', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -55,7 +55,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Step 3 - Replace the Words"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"textColor":"accent","fontSize":"medium"} -->
 <p class="has-accent-color has-text-color has-medium-font-size"><?php esc_html_e( '3', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

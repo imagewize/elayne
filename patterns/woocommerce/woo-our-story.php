@@ -29,7 +29,7 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large","right":"var:preset|spacing|xx-large","bottom":"var:preset|spacing|xx-large","left":"var:preset|spacing|xx-large"}}},"backgroundColor":"main","layout":{"type":"default"}} -->
-<div class="wp-block-column has-main-background-color has-background" style="padding-top:var(--wp--preset--spacing--xx-large);padding-right:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--xx-large);padding-left:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-column has-main-background-color has-background" style="padding-top:var(--wp--preset--spacing--xx-large);padding-right:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--xx-large);padding-left:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"metadata":{"name":"Story Content"},"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontSize":"var:preset|font-size|small","fontStyle":"normal","fontWeight":"400","letterSpacing":"0.22em","textTransform":"uppercase"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"accent-light","fontFamily":"heading"} -->
 <p class="has-accent-light-color has-text-color has-heading-font-family" style="margin-top:0;margin-bottom:0;font-size:var(--wp--preset--font-size--small);font-style:normal;font-weight:400;letter-spacing:0.22em;text-transform:uppercase"><?php esc_html_e( 'Our Story', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -46,7 +46,7 @@
 <p class="has-base-color has-text-color has-medium-font-size" style="margin-top:0;margin-bottom:0;font-weight:300;line-height:1.9"><?php esc_html_e( 'We work with heritage tanneries and artisan workshops to produce accessories that endure — not just in material quality, but in timeless aesthetic.', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large"},"blockGap":"var:preset|spacing|xx-large"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Story Stats"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large"},"blockGap":"var:preset|spacing|xx-large"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--xx-large)"><!-- wp:columns {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-columns" style="margin-top:0;margin-bottom:0"><!-- wp:column {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}}} -->
 <div class="wp-block-column"><!-- wp:heading {"level":3,"style":{"typography":{"fontStyle":"normal","fontWeight":"300","lineHeight":"1"},"spacing":{"margin":{"top":"0","bottom":"0"}}},"textColor":"accent-light","fontSize":"xx-large","fontFamily":"heading"} -->

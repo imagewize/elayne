@@ -67,7 +67,7 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"metadata":{"name":"Contact CTA"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|large","right":"var:preset|spacing|large","bottom":"var:preset|spacing|large","left":"var:preset|spacing|large"},"margin":{"left":"auto","right":"auto"}},"border":{"radius":"5px"}},"backgroundColor":"base","layout":{"type":"constrained","wideSize":"900px"}} -->
-<div class="wp-block-group has-base-background-color has-background" style="border-radius:5px;margin-left:auto;margin-right:auto;padding-top:var(--wp--preset--spacing--large);padding-right:var(--wp--preset--spacing--large);padding-bottom:var(--wp--preset--spacing--large);padding-left:var(--wp--preset--spacing--large)"><!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<div class="wp-block-group has-base-background-color has-background" style="border-radius:5px;margin-left:auto;margin-right:auto;padding-top:var(--wp--preset--spacing--large);padding-right:var(--wp--preset--spacing--large);padding-bottom:var(--wp--preset--spacing--large);padding-left:var(--wp--preset--spacing--large)"><!-- wp:group {"metadata":{"name":"Contact CTA Content"},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Contact Text"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained","wideSize":"600px"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"large"} -->
 <h3 class="wp-block-heading has-large-font-size"><?php esc_html_e( 'Still have questions?', 'elayne' ); ?></h3>

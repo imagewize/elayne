@@ -18,7 +18,7 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"50%","className":"overlap-column"} -->
-<div class="wp-block-column overlap-column" style="flex-basis:50%"><!-- wp:group {"className":"has-box-shadow","style":{"spacing":{"padding":{"top":"var:preset|spacing|medium","right":"var:preset|spacing|medium","bottom":"var:preset|spacing|medium","left":"var:preset|spacing|medium"},"blockGap":"var:preset|spacing|small"}},"backgroundColor":"base"} -->
+<div class="wp-block-column overlap-column" style="flex-basis:50%"><!-- wp:group {"metadata":{"name":"Hero Content"},"className":"has-box-shadow","style":{"spacing":{"padding":{"top":"var:preset|spacing|medium","right":"var:preset|spacing|medium","bottom":"var:preset|spacing|medium","left":"var:preset|spacing|medium"},"blockGap":"var:preset|spacing|small"}},"backgroundColor":"base"} -->
 <div class="wp-block-group has-box-shadow has-base-background-color has-background" style="padding-top:var(--wp--preset--spacing--medium);padding-right:var(--wp--preset--spacing--medium);padding-bottom:var(--wp--preset--spacing--medium);padding-left:var(--wp--preset--spacing--medium)"><!-- wp:paragraph {"className":"is-style-eyebrow","textColor":"primary","fontSize":"small"} -->
 <p class="is-style-eyebrow has-primary-color has-text-color has-small-font-size"><?php echo wp_kses_post( __( 'spa &amp; Retreat', 'elayne' ) ); ?></p>
 <!-- /wp:paragraph -->

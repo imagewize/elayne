@@ -10,7 +10,7 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"elayne/home-bold-hero","name":"Home Bold Hero"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large","bottom":"var:preset|spacing|x-large"},"margin":{"top":"0","bottom":"0"}}},"align":"full","backgroundColor":"tertiary","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--x-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--x-large)"><!-- wp:group {"metadata":{"name":"Hero"},"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":1,"align":"wide","fontSize":"xxx-large"} -->
 <h1 class="wp-block-heading alignwide has-xxx-large-font-size"><?php echo wp_kses_post( __( 'One theme.<br>A site for every kind of business.', 'elayne' ) ); ?></h1>
 <!-- /wp:heading -->
@@ -35,7 +35,7 @@
 <!-- /wp:column --></div>
 <!-- /wp:columns -->
 
-<!-- wp:group {"align":"wide","className":"is-style-home-bold-stage home-bold-stage-hero","backgroundColor":"primary-alt","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Hero Stage"},"align":"wide","className":"is-style-home-bold-stage home-bold-stage-hero","backgroundColor":"primary-alt","layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide is-style-home-bold-stage home-bold-stage-hero has-primary-alt-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/demo-restaurant.webp" alt="<?php echo esc_attr__( 'Homepage of a restaurant demo site', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
