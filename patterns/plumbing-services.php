@@ -26,7 +26,7 @@
 		<!-- /wp:group -->
 
 	<!-- wp:group {"metadata":{"name":"Services Grid"},"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
-	<div class="wp-block-group alignwide"><!-- wp:group {"metadata":{"name":"Service Card - Leak Detection & Repair"},"className":"is-style-plumbing-service-card","style":{"spacing":{"padding":"var:preset|spacing|large","blockGap":"var:preset|spacing|small"},"border":{"radius":"var:preset|border-radius|lg","width":"1px"}},"backgroundColor":"secondary","borderColor":"border-light","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group alignwide"><!-- wp:group {"metadata":{"name":"Service Card - Leak Detection and Repair"},"className":"is-style-plumbing-service-card","style":{"spacing":{"padding":"var:preset|spacing|large","blockGap":"var:preset|spacing|small"},"border":{"radius":"var:preset|border-radius|lg","width":"1px"}},"backgroundColor":"secondary","borderColor":"border-light","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group is-style-plumbing-service-card has-border-color has-border-light-border-color has-secondary-background-color has-background" style="border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding:var(--wp--preset--spacing--large)"><!-- wp:image {"width":"40px","sizeSlug":"full","linkDestination":"none"} -->
 			<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/plumbing/icon-leak.svg" alt="<?php esc_attr_e( 'Leak Detection and Repair', 'elayne' ); ?>" style="width:40px;height:auto"/></figure>
 			<!-- /wp:image -->
@@ -83,7 +83,7 @@
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:group {"metadata":{"name":"Service Card - Pipe Repair & Replacement"},"className":"is-style-plumbing-service-card","style":{"spacing":{"padding":"var:preset|spacing|large","blockGap":"var:preset|spacing|small"},"border":{"radius":"var:preset|border-radius|lg","width":"1px"}},"backgroundColor":"secondary","borderColor":"border-light","layout":{"type":"constrained"}} -->
+		<!-- wp:group {"metadata":{"name":"Service Card - Pipe Repair and Replacement"},"className":"is-style-plumbing-service-card","style":{"spacing":{"padding":"var:preset|spacing|large","blockGap":"var:preset|spacing|small"},"border":{"radius":"var:preset|border-radius|lg","width":"1px"}},"backgroundColor":"secondary","borderColor":"border-light","layout":{"type":"constrained"}} -->
 		<div class="wp-block-group is-style-plumbing-service-card has-border-color has-border-light-border-color has-secondary-background-color has-background" style="border-width:1px;border-radius:var(--wp--preset--border-radius--lg);padding:var(--wp--preset--spacing--large)"><!-- wp:image {"width":"40px","sizeSlug":"full","linkDestination":"none"} -->
 			<figure class="wp-block-image size-full is-resized"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/plumbing/icon-pipe.svg" alt="<?php esc_attr_e( 'Pipe Repair and Replacement', 'elayne' ); ?>" style="width:40px;height:auto"/></figure>
 			<!-- /wp:image -->

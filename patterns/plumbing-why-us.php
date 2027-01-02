@@ -91,15 +91,15 @@
 					</div>
 					<!-- /wp:group -->
 
-					<!-- wp:group {"metadata":{"name":"Why Us Item - Licensed & Insured"},"className":"is-style-plumbing-why-item","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
-					<div class="wp-block-group is-style-plumbing-why-item"><!-- wp:group {"metadata":{"name":"Check Icon - Licensed & Insured"},"className":"is-style-plumbing-check-icon","style":{"spacing":{"padding":{"top":"var:preset|spacing|x-small","bottom":"var:preset|spacing|x-small","left":"var:preset|spacing|x-small","right":"var:preset|spacing|x-small"}},"border":{"radius":"50%"}},"layout":{"type":"flex","justifyContent":"center","verticalAlignment":"center"}} -->
+					<!-- wp:group {"metadata":{"name":"Why Us Item - Licensed and Insured"},"className":"is-style-plumbing-why-item","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"top"}} -->
+					<div class="wp-block-group is-style-plumbing-why-item"><!-- wp:group {"metadata":{"name":"Check Icon - Licensed and Insured"},"className":"is-style-plumbing-check-icon","style":{"spacing":{"padding":{"top":"var:preset|spacing|x-small","bottom":"var:preset|spacing|x-small","left":"var:preset|spacing|x-small","right":"var:preset|spacing|x-small"}},"border":{"radius":"50%"}},"layout":{"type":"flex","justifyContent":"center","verticalAlignment":"center"}} -->
 						<div class="wp-block-group is-style-plumbing-check-icon" style="border-radius:50%;padding-top:var(--wp--preset--spacing--x-small);padding-right:var(--wp--preset--spacing--x-small);padding-bottom:var(--wp--preset--spacing--x-small);padding-left:var(--wp--preset--spacing--x-small)"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 							<figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/plumbing/icon-check-amber.svg" alt=""/></figure>
 							<!-- /wp:image -->
 						</div>
 						<!-- /wp:group -->
 
-						<!-- wp:group {"metadata":{"name":"Item Text - Licensed & Insured"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"constrained"}} -->
+						<!-- wp:group {"metadata":{"name":"Item Text - Licensed and Insured"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"constrained"}} -->
 						<div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"700"}},"fontSize":"small"} -->
 							<p class="has-small-font-size" style="font-weight:700"><?php esc_html_e( 'Licensed, Bonded & Insured', 'elayne' ); ?></p>
 							<!-- /wp:paragraph -->

@@ -44,7 +44,7 @@
 				<p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="line-height:1.7"><?php esc_html_e( 'Trained at Le Cordon Bleu Paris and having worked in Michelin-starred kitchens throughout Europe, Chef Alexandra\'s culinary philosophy centers on celebrating the natural flavors of premium ingredients while honoring sustainable farming practices.', 'elayne' ); ?></p>
 				<!-- /wp:paragraph -->
 
-				<!-- wp:group {"metadata":{"name":"Awards & Recognition"},"style":{"spacing":{"blockGap":"var:preset|spacing|small","margin":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
+				<!-- wp:group {"metadata":{"name":"Awards and Recognition"},"style":{"spacing":{"blockGap":"var:preset|spacing|small","margin":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
 				<div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--medium)"><!-- wp:heading {"level":4,"style":{"typography":{"fontWeight":"600"}},"textColor":"primary","fontFamily":"body","fontSize":"base"} -->
 					<h4 class="wp-block-heading has-primary-color has-text-color has-body-font-family has-base-font-size" style="font-weight:600"><?php echo wp_kses_post( __( 'Awards &amp; Recognition', 'elayne' ) ); ?></h4>
 					<!-- /wp:heading -->
