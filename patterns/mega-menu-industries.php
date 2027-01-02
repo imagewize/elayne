@@ -12,8 +12,8 @@
 <!-- wp:group {"metadata":{"patternName":"elayne/mega-menu-industries","name":"Mega Menu Industries"},"align":"wide","style":{"spacing":{"padding":{"top":"var:preset|spacing|large","bottom":"var:preset|spacing|large","left":"var:preset|spacing|large","right":"var:preset|spacing|large"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide" style="padding-top:var(--wp--preset--spacing--large);padding-right:var(--wp--preset--spacing--large);padding-bottom:var(--wp--preset--spacing--large);padding-left:var(--wp--preset--spacing--large)"><!-- wp:columns {"style":{"spacing":{"blockGap":{"top":"var:preset|spacing|medium","left":"var:preset|spacing|large"}}}} -->
 <div class="wp-block-columns"><!-- wp:column {"width":"75%"} -->
-<div class="wp-block-column" style="flex-basis:75%"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"grid","minimumColumnWidth":"15rem"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<div class="wp-block-column" style="flex-basis:75%"><!-- wp:group {"metadata":{"name":"Industries Grid"},"style":{"spacing":{"blockGap":"var:preset|spacing|large"}},"layout":{"type":"grid","minimumColumnWidth":"15rem"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Restaurants and Cafés"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Restaurants and cafés', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -23,7 +23,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Bistros and Wine Bars"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Bistros and wine bars', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -33,7 +33,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Spa and Wellness"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Spa and wellness', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -43,7 +43,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Nail Salons"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Nail salons', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -53,7 +53,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Home Services"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Home services', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -63,7 +63,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Online Shops"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Online shops', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -73,7 +73,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Publications"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Publications', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -83,7 +83,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Law Firms"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#"><?php esc_html_e( 'Law firms', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->
@@ -96,12 +96,12 @@
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"25%"} -->
-<div class="wp-block-column" style="flex-basis:25%"><!-- wp:group {"className":"is-style-home-mega-feature","backgroundColor":"primary","layout":{"type":"default"}} -->
+<div class="wp-block-column" style="flex-basis:25%"><!-- wp:group {"metadata":{"name":"Mega Feature"},"className":"is-style-home-mega-feature","backgroundColor":"primary","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-mega-feature has-primary-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/home/mega-feature.svg" alt=""/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Mega Feature Content"},"backgroundColor":"base","style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group has-base-background-color has-background"><!-- wp:heading {"level":3,"fontSize":"small"} -->
 <h3 class="wp-block-heading has-small-font-size"><a href="#industries"><?php esc_html_e( 'Not on the list?', 'elayne' ); ?></a></h3>
 <!-- /wp:heading -->

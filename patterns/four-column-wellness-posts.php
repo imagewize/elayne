@@ -17,7 +17,7 @@
 
 <!-- wp:query {"queryId":1,"query":{"perPage":4,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
 <div class="wp-block-query"><!-- wp:post-template {"className":"spa-post-grid","layout":{"type":"grid","columnCount":4}} -->
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"1.5rem"},"blockGap":"var:preset|spacing|small"}}} -->
+<!-- wp:group {"metadata":{"name":"Post Card"},"style":{"spacing":{"padding":{"top":"0","bottom":"1.5rem"},"blockGap":"var:preset|spacing|small"}}} -->
 <div class="wp-block-group" style="padding-top:0;padding-bottom:1.5rem"><!-- wp:post-featured-image {"isLink":true,"height":"290px","aspectRatio":"3/4","scale":"cover"} /-->
 
 <!-- wp:post-date {"fontSize":"small","style":{"typography":{"fontStyle":"normal","fontWeight":"500"},"color":{"text":"var:preset|color|primary"}}} /-->

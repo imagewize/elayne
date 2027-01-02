@@ -11,8 +11,8 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"elayne/home-bold-industries","name":"Home Bold Industries Cards"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large","bottom":"var:preset|spacing|xx-large"},"margin":{"top":"0","bottom":"0"}}},"align":"full","anchor":"industries","backgroundColor":"tertiary","layout":{"type":"default"}} -->
-<div id="industries" class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"align":"wide","className":"is-style-home-bold-head","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"default"}} -->
+<div id="industries" class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"metadata":{"name":"Industries"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Industries Header"},"align":"wide","className":"is-style-home-bold-head","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide is-style-home-bold-head"><!-- wp:heading {"fontSize":"x-large"} -->
 <h2 class="wp-block-heading has-x-large-font-size"><?php esc_html_e( 'Start from your kind of business', 'elayne' ); ?></h2>
 <!-- /wp:heading -->
@@ -22,13 +22,13 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"grid","minimumColumnWidth":"21rem"}} -->
-<div class="wp-block-group alignwide"><!-- wp:group {"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Industries Cards"},"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"grid","minimumColumnWidth":"21rem"}} -->
+<div class="wp-block-group alignwide"><!-- wp:group {"metadata":{"name":"Restaurants and Cafés Card"},"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-card has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/fandb/pan-seared-halibut.webp" alt="<?php echo esc_attr__( 'Pan-seared halibut on saffron rice', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Restaurants and Cafés Card Body"},"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-card-body"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Restaurants and cafés', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -45,12 +45,12 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Spa and Wellness Card"},"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-card has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/spa/spa-treatment-hot-stones.webp" alt="<?php echo esc_attr__( 'A hot stone massage', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Spa and Wellness Card Body"},"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-card-body"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Spa and wellness', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -67,12 +67,12 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Home Services Card"},"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-card has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/plumbing/hero-plumbing.webp" alt="<?php echo esc_attr__( 'Polished brass taps', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Home Services Card Body"},"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-card-body"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Home services', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -89,12 +89,12 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Nail Salons Card"},"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-card has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/nail-salon/why-nail-salon.webp" alt="<?php echo esc_attr__( 'A manicure in progress', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Nail Salons Card Body"},"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-card-body"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Nail salons', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -111,12 +111,12 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Online Shops Card"},"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-card has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/store/leather-bag.webp" alt="<?php echo esc_attr__( 'A leather bag with a tie and notebook', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Online Shops Card Body"},"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-card-body"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Online shops', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -133,12 +133,12 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Any Other Business Card"},"className":"is-style-home-bold-card","backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group is-style-home-bold-card has-base-background-color has-background"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/fandb/cafe-interior-about.webp" alt="<?php echo esc_attr__( 'A café interior', 'elayne' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:group {"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Any Other Business Card Body"},"className":"home-bold-card-body","style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group home-bold-card-body"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'Any other business', 'elayne' ); ?></h3>
 <!-- /wp:heading -->

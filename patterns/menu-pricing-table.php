@@ -13,14 +13,14 @@
 <h2 class="wp-block-heading has-text-align-center has-primary-color has-text-color has-heading-font-family has-large-font-size" style="font-weight:400"><?php esc_html_e( 'Wine List', 'elayne' ); ?></h2>
 <!-- /wp:heading -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Wine List"},"style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Red Wines"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500"},"spacing":{"padding":{"bottom":"var:preset|spacing|x-small"}},"border":{"bottom":{"color":"var:preset|color|border-light","width":"2px"}}},"textColor":"primary","fontFamily":"decorative","fontSize":"medium"} -->
 <h3 class="wp-block-heading has-primary-color has-text-color has-decorative-font-family has-medium-font-size" style="border-bottom-color:var(--wp--preset--color--border-light);border-bottom-width:2px;padding-bottom:var(--wp--preset--spacing--x-small);font-weight:500"><?php esc_html_e( 'Red Wines', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 1"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 1"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Cabernet Sauvignon, Napa Valley 2020', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -39,8 +39,8 @@
 <hr class="wp-block-separator has-text-color has-border-light-color has-alpha-channel-opacity has-border-light-background-color has-background is-style-dots" style="margin-top:var(--wp--preset--spacing--x-small);margin-bottom:var(--wp--preset--spacing--x-small)"/>
 <!-- /wp:separator -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 2"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 2"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Pinot Noir, Willamette Valley 2021', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -59,8 +59,8 @@
 <hr class="wp-block-separator has-text-color has-border-light-color has-alpha-channel-opacity has-border-light-background-color has-background is-style-dots" style="margin-top:var(--wp--preset--spacing--x-small);margin-bottom:var(--wp--preset--spacing--x-small)"/>
 <!-- /wp:separator -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 3"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 3"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Merlot, Bordeaux 2019', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -76,13 +76,13 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small","margin":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"White Wines"},"style":{"spacing":{"blockGap":"var:preset|spacing|small","margin":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--medium)"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500"},"spacing":{"padding":{"bottom":"var:preset|spacing|x-small"}},"border":{"bottom":{"color":"var:preset|color|border-light","width":"2px"}}},"textColor":"primary","fontFamily":"decorative","fontSize":"medium"} -->
 <h3 class="wp-block-heading has-primary-color has-text-color has-decorative-font-family has-medium-font-size" style="border-bottom-color:var(--wp--preset--color--border-light);border-bottom-width:2px;padding-bottom:var(--wp--preset--spacing--x-small);font-weight:500"><?php esc_html_e( 'White Wines', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 4"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 4"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Chardonnay, Sonoma 2021', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -101,8 +101,8 @@
 <hr class="wp-block-separator has-text-color has-border-light-color has-alpha-channel-opacity has-border-light-background-color has-background is-style-dots" style="margin-top:var(--wp--preset--spacing--x-small);margin-bottom:var(--wp--preset--spacing--x-small)"/>
 <!-- /wp:separator -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 5"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 5"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Sauvignon Blanc, Marlborough 2022', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -121,8 +121,8 @@
 <hr class="wp-block-separator has-text-color has-border-light-color has-alpha-channel-opacity has-border-light-background-color has-background is-style-dots" style="margin-top:var(--wp--preset--spacing--x-small);margin-bottom:var(--wp--preset--spacing--x-small)"/>
 <!-- /wp:separator -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 6"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 6"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Riesling, Mosel 2021', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -138,13 +138,13 @@
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small","margin":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Sparkling"},"style":{"spacing":{"blockGap":"var:preset|spacing|small","margin":{"top":"var:preset|spacing|medium"}}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group" style="margin-top:var(--wp--preset--spacing--medium)"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500"},"spacing":{"padding":{"bottom":"var:preset|spacing|x-small"}},"border":{"bottom":{"color":"var:preset|color|border-light","width":"2px"}}},"textColor":"primary","fontFamily":"decorative","fontSize":"medium"} -->
 <h3 class="wp-block-heading has-primary-color has-text-color has-decorative-font-family has-medium-font-size" style="border-bottom-color:var(--wp--preset--color--border-light);border-bottom-width:2px;padding-bottom:var(--wp--preset--spacing--x-small);font-weight:500"><?php esc_html_e( 'Sparkling', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 7"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 7"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Champagne Brut, France NV', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -163,8 +163,8 @@
 <hr class="wp-block-separator has-text-color has-border-light-color has-alpha-channel-opacity has-border-light-background-color has-background is-style-dots" style="margin-top:var(--wp--preset--spacing--x-small);margin-bottom:var(--wp--preset--spacing--x-small)"/>
 <!-- /wp:separator -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<!-- wp:group {"metadata":{"name":"Menu Item 8"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Price Row 8"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"style":{"typography":{"fontWeight":"500"}},"textColor":"main","fontFamily":"body","fontSize":"small"} -->
 <p class="has-main-color has-text-color has-body-font-family has-small-font-size" style="font-weight:500"><?php esc_html_e( 'Prosecco, Veneto DOC', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

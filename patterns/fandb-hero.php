@@ -30,17 +30,17 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:column -->
 <!-- wp:column {"width":"45%","className":"fandb-hero-figure"} -->
-<div class="wp-block-column fandb-hero-figure" style="flex-basis:45%"><!-- wp:group {"className":"fandb-hero-figure-inner","backgroundColor":"tertiary","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"layout":{"type":"default"}} -->
+<div class="wp-block-column fandb-hero-figure" style="flex-basis:45%"><!-- wp:group {"metadata":{"name":"Hero Figure"},"className":"fandb-hero-figure-inner","backgroundColor":"tertiary","style":{"spacing":{"padding":{"top":"0","right":"0","bottom":"0","left":"0"}}},"layout":{"type":"default"}} -->
 <div class="wp-block-group fandb-hero-figure-inner has-tertiary-background-color has-background" style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
 <figure class="wp-block-image size-full"><img src="<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/bistro/hero-wine-bar.webp" alt="<?php echo esc_attr__( 'Friends gathered around a table at the wine bar', 'elayne' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"fandb-hero-chip fandb-hero-chip-rating","style":{"spacing":{"padding":{"top":"0.6rem","right":"1rem","bottom":"0.6rem","left":"1rem"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+<!-- wp:group {"metadata":{"name":"Hero Chip - Rating"},"className":"fandb-hero-chip fandb-hero-chip-rating","style":{"spacing":{"padding":{"top":"0.6rem","right":"1rem","bottom":"0.6rem","left":"1rem"}}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group fandb-hero-chip fandb-hero-chip-rating" style="padding-top:0.6rem;padding-right:1rem;padding-bottom:0.6rem;padding-left:1rem"><!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"typography":{"fontWeight":"600"},"color":{"text":"var:preset|color|main"}}} -->
 <p class="has-text-color" style="color:var(--wp--preset--color--main);margin-top:0;margin-bottom:0;font-weight:600"><span style="color:var(--wp--preset--color--border-light)">&#9733;</span> 4.9 &nbsp;·&nbsp; <?php esc_html_e( '412 reviews', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"fandb-hero-chip fandb-hero-chip-open","backgroundColor":"primary","style":{"spacing":{"padding":{"top":"0.6rem","right":"1rem","bottom":"0.6rem","left":"1rem"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<!-- wp:group {"metadata":{"name":"Hero Chip - Open"},"className":"fandb-hero-chip fandb-hero-chip-open","backgroundColor":"primary","style":{"spacing":{"padding":{"top":"0.6rem","right":"1rem","bottom":"0.6rem","left":"1rem"}}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group fandb-hero-chip fandb-hero-chip-open has-primary-background-color has-background" style="padding-top:0.6rem;padding-right:1rem;padding-bottom:0.6rem;padding-left:1rem"><!-- wp:paragraph {"style":{"spacing":{"margin":{"top":"0","bottom":"0"}},"typography":{"fontWeight":"600"}},"textColor":"on-primary"} -->
 <p class="has-on-primary-color has-text-color" style="margin-top:0;margin-bottom:0;font-weight:600"><?php esc_html_e( 'Open Now · Table for 2 →', 'elayne' ); ?></p>
 <!-- /wp:paragraph --></div>

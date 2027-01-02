@@ -36,7 +36,7 @@
 <p style="font-style:normal;font-weight:600"><?php esc_html_e( 'Company', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Company Links"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-small-font-size"><!-- wp:paragraph -->
 <p><?php esc_html_e( 'About', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -60,7 +60,7 @@
 <p style="font-style:normal;font-weight:600"><?php esc_html_e( 'Resources', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Resources Links"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-small-font-size"><!-- wp:paragraph -->
 <p><?php esc_html_e( 'Blog', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -84,7 +84,7 @@
 <p style="font-style:normal;font-weight:600"><?php esc_html_e( 'Product', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"constrained"}} -->
+<!-- wp:group {"metadata":{"name":"Product Links"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"constrained"}} -->
 <div class="wp-block-group has-small-font-size"><!-- wp:paragraph -->
 <p><?php esc_html_e( 'Features', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -107,12 +107,12 @@
 <!-- /wp:columns -->
 
 <!-- wp:group {"metadata":{"name":"Footer Subnav"},"align":"wide","style":{"spacing":{"padding":{"top":"40px"}},"elements":{"link":{"color":{"text":"var:preset|color|main-accent"}}}},"textColor":"main-accent"} -->
-<div class="wp-block-group alignwide has-main-accent-color has-text-color has-link-color" style="padding-top:40px"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group alignwide has-main-accent-color has-text-color has-link-color" style="padding-top:40px"><!-- wp:group {"metadata":{"name":"Footer Subnav Row"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"fontSize":"small"} -->
 <p class="has-small-font-size"><?php echo wp_kses_post( sprintf( /* translators: %1$s: year, %2$s: theme link */ __( '© %1$s Powered by WordPress and %2$s', 'elayne' ), esc_html( date( 'Y' ) ), '<a href="https://wordpress.org/themes/elayne/">Elayne</a>' ) ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"flex","flexWrap":"nowrap"}} -->
+<!-- wp:group {"metadata":{"name":"Footer Subnav Links"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"fontSize":"small","layout":{"type":"flex","flexWrap":"nowrap"}} -->
 <div class="wp-block-group has-small-font-size"><!-- wp:paragraph -->
 <p><?php esc_html_e( 'Download', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

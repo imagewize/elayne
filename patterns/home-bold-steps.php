@@ -11,8 +11,8 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"elayne/home-bold-steps","name":"Home Bold Three Steps"},"style":{"spacing":{"padding":{"top":"var:preset|spacing|xx-large","bottom":"var:preset|spacing|xx-large"},"margin":{"top":"0","bottom":"0"}}},"align":"full","anchor":"how","backgroundColor":"tertiary","layout":{"type":"default"}} -->
-<div id="how" class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"align":"wide","className":"is-style-home-bold-head","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"default"}} -->
+<div id="how" class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xx-large);padding-bottom:var(--wp--preset--spacing--xx-large)"><!-- wp:group {"metadata":{"name":"Steps"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Steps Header"},"align":"wide","className":"is-style-home-bold-head","style":{"spacing":{"blockGap":"var:preset|spacing|medium"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide is-style-home-bold-head"><!-- wp:heading {"fontSize":"x-large"} -->
 <h2 class="wp-block-heading has-x-large-font-size"><?php esc_html_e( 'From install to a finished page', 'elayne' ); ?></h2>
 <!-- /wp:heading -->
@@ -22,8 +22,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"wide","className":"is-style-home-bold-steps","style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
-<div class="wp-block-group alignwide is-style-home-bold-steps"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Steps Grid"},"align":"wide","className":"is-style-home-bold-steps","style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"grid","minimumColumnWidth":"18rem"}} -->
+<div class="wp-block-group alignwide is-style-home-bold-steps"><!-- wp:group {"metadata":{"name":"Step 1 - Pick a Style"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"home-bold-step-number","textColor":"accent","fontSize":"xxx-large"} -->
 <p class="home-bold-step-number has-accent-color has-text-color has-xxx-large-font-size"><?php esc_html_e( '1', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -37,7 +37,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Step 2 - Insert a Page"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"home-bold-step-number","textColor":"accent","fontSize":"xxx-large"} -->
 <p class="home-bold-step-number has-accent-color has-text-color has-xxx-large-font-size"><?php esc_html_e( '2', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->
@@ -51,7 +51,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Step 3 - Replace the Words"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:paragraph {"className":"home-bold-step-number","textColor":"accent","fontSize":"xxx-large"} -->
 <p class="home-bold-step-number has-accent-color has-text-color has-xxx-large-font-size"><?php esc_html_e( '3', 'elayne' ); ?></p>
 <!-- /wp:paragraph -->

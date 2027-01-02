@@ -9,7 +9,7 @@
  */
 ?>
 <!-- wp:group {"metadata":{"categories":["elayne/food-beverage","elayne/features"],"patternName":"elayne/menu-daily-specials","name":"Daily Specials Menu"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|xxx-large","bottom":"var:preset|spacing|xxx-large","left":"var:preset|spacing|medium","right":"var:preset|spacing|medium"},"margin":{"top":"0","bottom":"0"},"blockGap":"var:preset|spacing|x-large"}},"backgroundColor":"tertiary","layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xxx-large);padding-right:var(--wp--preset--spacing--medium);padding-bottom:var(--wp--preset--spacing--xxx-large);padding-left:var(--wp--preset--spacing--medium)"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-tertiary-background-color has-background" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--xxx-large);padding-right:var(--wp--preset--spacing--medium);padding-bottom:var(--wp--preset--spacing--xxx-large);padding-left:var(--wp--preset--spacing--medium)"><!-- wp:group {"metadata":{"name":"Header"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"constrained"}} -->
 <div class="wp-block-group"><!-- wp:heading {"textAlign":"center","style":{"typography":{"fontWeight":"400"}},"textColor":"primary","fontSize":"large","fontFamily":"heading"} -->
 <h2 class="wp-block-heading has-text-align-center has-primary-color has-text-color has-heading-font-family has-large-font-size" style="font-weight:400"><?php esc_html_e( 'Chef\'s Daily Specials', 'elayne' ); ?></h2>
 <!-- /wp:heading -->
@@ -19,8 +19,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"style":{"spacing":{"blockGap":"0"},"border":{"radius":"12px"}},"backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Specials List"},"style":{"spacing":{"blockGap":"var:preset|spacing|x-large"}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Special Card 1"},"style":{"spacing":{"blockGap":"0"},"border":{"radius":"12px"}},"backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group has-base-background-color has-background" style="border-radius:12px"><!-- wp:columns {"verticalAlignment":"stretch","style":{"spacing":{"blockGap":{"left":"0"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-stretch"><!-- wp:column {"verticalAlignment":"stretch","width":"45%"} -->
 <div class="wp-block-column is-vertically-aligned-stretch" style="flex-basis:45%"><!-- wp:cover {"url":"<?php echo esc_url( get_template_directory_uri() ); ?>/patterns/images/fandb/pan-seared-halibut.webp","alt":"<?php echo esc_attr__( 'Pan-Seared Halibut', 'elayne' ); ?>","dimRatio":0,"minHeight":100,"minHeightUnit":"%","isDark":false,"style":{"border":{"radius":{"topLeft":"12px","bottomLeft":"12px"}}}} -->
@@ -47,7 +47,7 @@
 <p class="has-main-accent-color has-text-color has-x-small-font-size" style="font-style:italic"><?php echo wp_kses_post( __( '<strong>Chef\'s Note:</strong> "This dish showcases the best of our local fisherman\'s daily catch. The delicate halibut pairs beautifully with the creamy risotto and bright citrus notes."', 'elayne' ) ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<!-- wp:group {"metadata":{"name":"Price Row 1"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":4,"style":{"typography":{"fontWeight":"500"}},"textColor":"primary","fontSize":"medium"} -->
 <h4 class="wp-block-heading has-primary-color has-text-color has-medium-font-size" style="font-weight:500"><?php esc_html_e( '€32.00', 'elayne' ); ?></h4>
 <!-- /wp:heading -->
@@ -60,7 +60,7 @@
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"0"},"border":{"radius":"12px"}},"backgroundColor":"base","layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Special Card 2"},"style":{"spacing":{"blockGap":"0"},"border":{"radius":"12px"}},"backgroundColor":"base","layout":{"type":"default"}} -->
 <div class="wp-block-group has-base-background-color has-background" style="border-radius:12px"><!-- wp:columns {"verticalAlignment":"stretch","style":{"spacing":{"blockGap":{"left":"0"}}}} -->
 <div class="wp-block-columns are-vertically-aligned-stretch"><!-- wp:column {"verticalAlignment":"center","width":"55%","style":{"spacing":{"padding":{"top":"var:preset|spacing|large","bottom":"var:preset|spacing|large","left":"var:preset|spacing|large","right":"var:preset|spacing|large"},"blockGap":"var:preset|spacing|small"}}} -->
 <div class="wp-block-column is-vertically-aligned-center" style="padding-top:var(--wp--preset--spacing--large);padding-right:var(--wp--preset--spacing--large);padding-bottom:var(--wp--preset--spacing--large);padding-left:var(--wp--preset--spacing--large);flex-basis:55%"><!-- wp:heading {"level":3,"style":{"typography":{"fontWeight":"500"}},"textColor":"primary","fontSize":"medium","fontFamily":"decorative"} -->
@@ -79,7 +79,7 @@
 <p class="has-main-accent-color has-text-color has-x-small-font-size" style="font-style:italic"><?php echo wp_kses_post( __( '<strong>Chef\'s Note:</strong> "Our pasta is made fresh every morning. This vegetarian special celebrates the earthy flavors of autumn with locally foraged wild mushrooms."', 'elayne' ) ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<!-- wp:group {"metadata":{"name":"Price Row 2"},"style":{"spacing":{"blockGap":"var:preset|spacing|small"}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":4,"style":{"typography":{"fontWeight":"500"}},"textColor":"primary","fontSize":"medium"} -->
 <h4 class="wp-block-heading has-primary-color has-text-color has-medium-font-size" style="font-weight:500"><?php esc_html_e( '€22.00', 'elayne' ); ?></h4>
 <!-- /wp:heading -->

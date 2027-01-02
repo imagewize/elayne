@@ -10,9 +10,9 @@
  */
 ?>
 <!-- wp:group {"metadata":{"patternName":"elayne/home-facts","name":"Home Facts Strip"},"align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|small","bottom":"var:preset|spacing|small"},"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
-<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small)"><!-- wp:group {"layout":{"type":"constrained"}} -->
-<div class="wp-block-group"><!-- wp:group {"align":"wide","className":"is-style-home-facts elayne-reveal-sequence","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"grid","minimumColumnWidth":"16rem"}} -->
-<div class="wp-block-group alignwide is-style-home-facts elayne-reveal-sequence"><!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding-top:var(--wp--preset--spacing--small);padding-bottom:var(--wp--preset--spacing--small)"><!-- wp:group {"metadata":{"name":"Facts Strip"},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group"><!-- wp:group {"metadata":{"name":"Facts Grid"},"align":"wide","className":"is-style-home-facts elayne-reveal-sequence","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"grid","minimumColumnWidth":"16rem"}} -->
+<div class="wp-block-group alignwide is-style-home-facts elayne-reveal-sequence"><!-- wp:group {"metadata":{"name":"Fact - Patterns"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( '140+ patterns', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -22,7 +22,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Fact - Style Variations"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( '8 style variations', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -32,7 +32,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Fact - Templates"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( '19 templates', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
@@ -42,7 +42,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
+<!-- wp:group {"metadata":{"name":"Fact - WooCommerce"},"style":{"spacing":{"blockGap":"var:preset|spacing|2-x-small"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group"><!-- wp:heading {"level":3,"fontSize":"medium"} -->
 <h3 class="wp-block-heading has-medium-font-size"><?php esc_html_e( 'WooCommerce', 'elayne' ); ?></h3>
 <!-- /wp:heading -->
